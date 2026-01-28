@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACEBOOK</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+    <div id="parent">
+
+        <div id="second">
+
+            <p id="parr">
+                <span id="create">Create an account</span> <br>
+                <span id="free">It's free and always will be.</span>
+
+            </p>
+
+            <form method="post" id="form">
+
+                <input type="text" placeholder="First name" id="firstname" required>
+
+                <input type="text" placeholder="Surname" id="surname" required> <br><br>
+
+                <input type="text" placeholder="Mobile number or email address" id="mobile" required> <br><br>
+
+                <input type="password" placeholder="Enter password" id="password" required oninput="check()"> <br>
+
+                <!-- <input type="password" placeholder="Confirm password" id="password2" required oninput="check()"> <br>
+                <span id="error"></span> -->
+
+                <!-- <script type="text/javascript">
+
+                    function check(){
+                        let pass = document.getElementById("password").value;
+                        let pass2 = document.getElementById("password2").value;
+
+                        if(!pass == pass2){
+                            document.getElementById("error").textContent = "Password does not match!";
+                            document.getElementById("error").style.color = "red";
+                        }else{
+                            document.getElementById("error").textContent = "Password matches correctly!";
+                            document.getElementById("error").style.color = "green";
+                        }
+                    }
+
+                </script> -->
+
+                <p>Birthday</p> 
+
+                <select name="" id="select">
+                    <option value="">Day</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                    <option value="13">13</option>
+                    <option value="14">14</option>
+                    <option value="15">15</option>
+                    <option value="16">16</option>
+                    <option value="17">17</option>
+                    <option value="18">18</option>
+                    <option value="19">19</option>
+                    <option value="20">20</option>
+                    <option value="21">21</option>
+                    <option value="22">21</option>
+                    <option value="22">22</option>
+                    <option value="23">23</option>
+                    <option value="24">24</option>
+                    <option value="25">25</option>
+                    <option value="26">26</option>
+                    <option value="27">27</option>
+                    <option value="28">28</option>
+                    <option value="29">29</option>
+                    <option value="30">30</option>
+                    <option value="31">31</option>
+                </select>
+
+                <select name="" id="select2">
+                    <option value="">Month</option>
+                    <option value="Jan">Jan</option>
+                    <option value="Feb">Feb</option>
+                    <option value="March">March</option>
+                    <option value="April">April</option>
+                    <option value="May">May</option>
+                    <option value="June">June</option>
+                    <option value="July">July</option>
+                    <option value="Aug">Aug</option>
+                    <option value="Sept">Sept</option>
+                    <option value="Oct">Oct</option>
+                    <option value="Nov">Nov</option>
+                    <option value="Dec">Dec</option>
+                </select>
+
+                <select name="" id="select3">
+                    <option value="">Year</option>
+                    <option value="1990">1990</option>
+                    <option value="1991">1991</option>
+                    <option value="1992">1992</option>
+                    <option value="1993">1993</option>
+                    <option value="1994">1994</option>
+                    <option value="1995">1995</option>
+                    <option value="1996">1996</option>
+                    <option value="1997">1997</option>
+                    <option value="1998">1998</option>
+                    <option value="1999">1999</option>
+                    <option value="2000">2000</option>
+                    <option value="2001">2001</option>
+                    <option value="2002">2002</option>
+                    <option value="2003">2003</option>
+                    <option value="2004">2004</option>
+                    <option value="2005">2005</option>
+                </select> <br><br>
+
+                <input type="radio" name="male" id="sex"> 
+                <label for="text">Female</label>
+
+                <input type="radio" name="male" id="sex"> 
+                <label for="text">Male</label> <br>
+
+                <p id="pclick">
+                    By clicking Sign Up, you agree to our <a href="" id="terms">Terms, Data Policy</a> and 
+                    <a href="" id="terms">Cookie <br>Policy.</a> 
+                    You may receive SMS notifications from us and can opt out out at <br>
+                    any time. 
+                </p> 
+
+                <button type="submit" id="submit">Sign Up</button> <br><br>
+
+                <p id="page">
+                    <a href="#" id="terms">Create a Page</a> for celebrity, band or business.
+                </p>
+
+            </form>
+
+            <a href="" id="why">Why do I need to provide my <br>
+            date of birth</a>
+
+        </div>
+
+        <div id="first">
+
+            <img src="IMAGE/fbicon.png" alt="" id="logo">
+
+            <p id="par">
+                <span id="thanks">Thanks for stopping by!</span> <br><br>
+                <span id="we">We hope to see you again soon.</span>
+            </p>
+
+        </div>
+
+        <div id="overlay">
+
+            <p id="face">facebook</p>
+
+            <form method="post">
+
+                <label for="text" id="email">Email or Phone</label> <br>
+                <input type="text" id="email2" required>
+
+                <label for="password" id="pass">Password</label> <br>
+                <input type="password" id="pass2" required> <br>
+
+                <button type="submit" id="sub">Log In</button>
+
+            </form>
+
+            <a href="#" id="for">Forgotten Account?</a>
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
